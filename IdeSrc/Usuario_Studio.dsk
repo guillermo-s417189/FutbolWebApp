@@ -1,0 +1,162 @@
+[Workspace]
+CurrentProject=WebApp.src
+Location=C:\DataFlex Projects\FutbolWebApp\IdeSrc\Usuario_Studio.dsk
+CreateNew=3
+[TabWindows]
+GroupCount=1
+HorizontalGroups=1
+[TabGroup0]
+GroupSize=40
+SelectedTab=13
+[Window0]
+Filename=Workspace Dashboard
+ViewType=101
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+TabIndex=0
+TabGroup=0
+[Window1]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\WebApp.src
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=1
+TabGroup=0
+[Window2]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\EntrenadorSelect.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=2
+TabGroup=0
+[Window3]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\EntrenadorZoom.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=3
+TabGroup=0
+[Window4]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\JugadorSelect.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=4
+TabGroup=0
+[Window5]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\JugadorZoom.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=5
+TabGroup=0
+[Window6]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\PosicionSelect.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=6
+TabGroup=0
+[Window7]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\PosicionZoom.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=7
+TabGroup=0
+[Window8]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\EquipoSelect.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=8
+TabGroup=0
+[Window9]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\EquipoZoom.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=9
+TabGroup=0
+[Window10]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\LigaSelect.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=10
+TabGroup=0
+[Window11]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\LigaZoom.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=0
+CursorColumn=0
+TabIndex=11
+TabGroup=0
+[Window12]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\Dashboard.wo
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=155
+CursorColumn=12
+TabIndex=12
+TabGroup=0
+[Window13]
+Filename=C:\Program Files\DataFlex 25.0\Pkg\cWebAppBase_Mixin.pkg
+ViewType=1
+Top=21
+Left=0
+Bottom=1078
+Right=2068
+CursorLine=292
+CursorColumn=0
+TabIndex=13
+TabGroup=0
