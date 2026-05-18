@@ -7,6 +7,7 @@ Use cWebPanel.pkg
 Use cWebMenuGroup.pkg
 Use cWebMenuItem.pkg
 Use cWebForm.pkg
+Use EquipoSelect.wo
 
 Use cligaDataDictionary.dd
 
@@ -45,6 +46,17 @@ Object oLigaZoom is a cWebView
             Set peLabelPosition to lpTop
             Set psLabel to "Pais"
         End_Object 
+        
+        Object oEquiposLista is a cWebList
+           Set piColumnSpan to 12
+           Set psCaption to "Equipos de la liga"
+
+         Object oNombreEquipo is a cWebColumn
+          Entry_Item equipo.Nombre
+          Set psCaption to "Equipo"
+      End_Object
+
+ End_Object
     End_Object 
 
     Object oActionGroup is a cWebMenuGroup
@@ -89,6 +101,15 @@ Object oLigaZoom is a cWebView
             End_Procedure
 
         End_Object 
+        Object oVerEquiposBtn is a cWebMenuItem
+           Set psCaption to "Ver equipos"
+           Set peActionDisplay to adMenu
+
+           Procedure OnClick
+             Send NavigateBegin to oEquipoSelect
+          End_Procedure
+    End_Object
+        
     End_Object 
 
     Procedure SetActionButtons
@@ -127,6 +148,9 @@ Object oLigaZoom is a cWebView
     End_Procedure
 
     Procedure OnNavigateForward tWebNavigateData NavigateData Integer hoInvokingView Integer hoInvokingObject
+        Showln "Invoking Object:"
+        Showln hoInvokingObject
+        
         Case Begin
             Case (NavigateData.eNavigateType = nfFromMain)
                 // If from main, this is a propbably a main file Select to Zoom.
@@ -149,3 +173,4 @@ Object oLigaZoom is a cWebView
     End_Procedure
 
 End_Object 
+
